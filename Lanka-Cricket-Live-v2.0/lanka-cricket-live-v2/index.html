@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101820">
+  <meta name="description" content="Lanka Cricket Live — official cricket streams, fixtures, results and match information for Sri Lankan fans.">
+  <title>Lanka Cricket Live | Cricket for Everyone</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Lanka Cricket Live home">
+      <span class="brand-mark">LC</span>
+      <span><strong>LANKA CRICKET</strong><small>LIVE</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav" class="main-nav">
+      <a class="active" href="#home" data-i18n="navHome">Home</a>
+      <a href="#watch" data-i18n="navWatch">Watch</a>
+      <a href="#fixtures" data-i18n="navFixtures">Fixtures</a>
+      <a href="#results" data-i18n="navResults">Results</a>
+      <a href="#about" data-i18n="navAbout">About</a>
+    </nav>
+    <button class="language-switch" id="languageToggle" type="button" aria-label="Change language">සිංහල</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="live-dot"></span><span data-i18n="eyebrow">YOUR CRICKET HOME</span></span>
+        <h1 data-i18n="heroTitle">Cricket belongs<br><em>to everyone.</em></h1>
+        <p data-i18n="heroText">Find official live broadcasts, follow match information and never miss a fixture.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#watch" data-i18n="watchNow">Explore live coverage <span>↗</span></a>
+          <a class="button button-quiet" href="#fixtures" data-i18n="viewFixtures">View fixtures</a>
+        </div>
+        <p class="micro-note" data-i18n="freeNote">Free to use. Official sources only. No account required.</p>
+      </div>
+      <div class="hero-art" role="img" aria-label="Cricket stadium illustration">
+        <div class="stadium-glow"></div>
+        <div class="score-card"><span class="score-label">LANKA CRICKET LIVE</span><strong>PLAY<br>WITH<br>PASSION.</strong><span class="score-line">SRI LANKA • CRICKET</span></div>
+        <div class="ball"></div>
+        <div class="hero-stripe"></div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Service notice">
+      <span class="ticker-label" data-i18n="noticeLabel">OUR PROMISE</span>
+      <p data-i18n="noticeText">We link to or embed broadcasts only when the rights holder makes them available for public viewing and embedding.</p>
+    </section>
+
+    <section class="section" id="watch">
+      <div class="section-heading">
+        <div><span class="eyebrow" data-i18n="watchEyebrow">OFFICIAL COVERAGE</span><h2 data-i18n="watchTitle">Watch cricket, the right way.</h2></div>
+        <span class="section-tag">01 / 04</span>
+      </div>
+      <div class="notice-panel">
+        <div class="notice-icon">▶</div>
+        <div>
+          <h3 data-i18n="livePanelTitle">Automatic official live-stream finder</h3>
+          <p data-i18n="livePanelText">Checking approved cricket broadcasters. Streams are shown only from the approved channel list. Official watch links are used by default; embedded players require separate permission.</p>
+        </div>
+      </div>
+      <div class="live-status" id="liveStatus" role="status" aria-live="polite">
+        <span class="status-pulse"></span><span data-i18n="checkingStreams">Checking official channels…</span>
+      </div>
+      <div class="live-grid" id="liveGrid"></div>
+      <div class="source-grid" id="sourceGrid">
+        <article class="source-card">
+          <div class="source-symbol">SL</div><div class="source-info"><h3>Sri Lanka Cricket</h3><p data-i18n="slcDescription">Official cricket board updates, videos and selected live coverage.</p><a href="https://www.youtube.com/@srilankacricket" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="visitChannel">Visit official channel ↗</a></div>
+        </article>
+        <article class="source-card">
+          <div class="source-symbol">TV</div><div class="source-info"><h3>Talent TV Sports</h3><p data-i18n="talentDescription">Check its official platform for available domestic and youth cricket coverage.</p><a href="https://www.youtube.com/@Talenttvsports" target="_blank" rel="noopener noreferrer" class="text-link">Visit official sports channel ↗</a><br><a href="https://www.talenttv.lk/" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="visitSite">Visit official website ↗</a></div>
+        </article>
+        <article class="source-card">
+          <div class="source-symbol">TP</div><div class="source-info"><h3>ThePapare</h3><p data-i18n="papareDescription">Sri Lankan sports coverage and selected cricket broadcasts.</p><a href="https://www.thepapare.com/" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="visitSite">Visit official website ↗</a></div>
+        </article>
+        <article class="source-card">
+          <div class="source-symbol">ICC</div><div class="source-info"><h3>International Cricket Council</h3><p data-i18n="iccDescription">Official international cricket news, video and tournament information.</p><a href="https://www.icc-cricket.com/" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="visitSite">Visit official website ↗</a></div>
+        </article>
+      </div>
+      <p class="disclaimer" data-i18n="rightsNote">Availability, geographic restrictions and embedding permissions are controlled by each rights holder. A free television broadcast does not automatically mean a free online stream.</p>
+    </section>
+
+    <section class="section section-muted" id="fixtures">
+      <div class="section-heading">
+        <div><span class="eyebrow" data-i18n="fixturesEyebrow">WHAT'S COMING UP</span><h2 data-i18n="fixturesTitle">Match fixtures</h2></div>
+        <span class="section-tag">02 / 04</span>
+      </div>
+      <div class="empty-state"><span class="empty-icon">◷</span><h3 data-i18n="fixturesEmptyTitle">Fixtures will appear here</h3><p data-i18n="fixturesEmptyText">We have not connected a verified fixtures data source yet. Check the official cricket calendars for confirmed schedules.</p><a class="button button-outline" href="https://www.srilankacricket.lk/" target="_blank" rel="noopener noreferrer" data-i18n="officialCalendar">Sri Lanka Cricket ↗</a></div>
+    </section>
+
+    <section class="section" id="results">
+      <div class="section-heading">
+        <div><span class="eyebrow" data-i18n="resultsEyebrow">THE SCOREBOARD</span><h2 data-i18n="resultsTitle">Latest results</h2></div>
+        <span class="section-tag">03 / 04</span>
+      </div>
+      <div class="empty-state compact"><span class="empty-icon">▤</span><h3 data-i18n="resultsEmptyTitle">Results coming soon</h3><p data-i18n="resultsEmptyText">We will show results when a reliable, permitted score source is connected.</p></div>
+    </section>
+
+    <section class="about-band" id="about">
+      <div><span class="eyebrow" data-i18n="aboutEyebrow">BUILT FOR SRI LANKA</span><h2 data-i18n="aboutTitle">A home for every cricket fan.</h2></div>
+      <p data-i18n="aboutText">Lanka Cricket Live is an independent cricket discovery website. We do not own, host, record or retransmit match broadcasts. All video remains on the official broadcaster's platform.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">LC</span><span><strong>LANKA CRICKET</strong><small>LIVE</small></span></a>
+    <p>© <span id="year"></span> Lanka Cricket Live. <span data-i18n="footerText">Independent fan platform. Not affiliated with Sri Lanka Cricket or the ICC.</span></p>
+    <a href="#about" data-i18n="copyrightPolicy">Copyright & source policy</a>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>
